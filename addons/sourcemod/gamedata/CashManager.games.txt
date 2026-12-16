@@ -37,7 +37,7 @@
 			{
 				"windows"		"278" // Outdated ?
 				"linux"			"1168"
-				"linux64"			"1180"
+				"linux64"			"1149"
 			}
 		}
 	}
